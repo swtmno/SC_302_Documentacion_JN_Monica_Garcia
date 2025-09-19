@@ -1,1 +1,1 @@
-# SC_302_Documentacion_JN_Monica_Garcia
+Esta es mi primera práctica con GitHub.
